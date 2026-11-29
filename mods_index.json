@@ -1,8 +1,47 @@
 {
   "version": 3,
-  "totalMods": 3492,
-  "lastUpdated": "2026-11-29T01:06:18.431Z",
+  "totalMods": 3495,
+  "lastUpdated": "2026-11-29T01:06:25.407Z",
   "mods": [
+    {
+      "id": "freddy_fazbear_suit",
+      "name": "Freddy Fazbear (suit)",
+      "author": "makakapyknyla",
+      "dateAdded": "2026-11-29T01:06:17.801Z",
+      "category": "Clothes",
+      "imageStoragePath": "mod-images/freddy_fazbear_suit.jpg",
+      "downloadLink": "https://cdn.getdata.one/melon/files/c95c1cf9-f11a-4ea6-9428-1daf83f12732.zip",
+      "pageLink": "https://melonplay.com/mod/freddy-fazbear-suit-id53992",
+      "source": "melonplay",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
+    {
+      "id": "scarlet_spider",
+      "name": "Scarlet Spider",
+      "author": "Kot_Gandonio",
+      "dateAdded": "2026-11-29T01:06:17.800Z",
+      "category": "Living",
+      "imageStoragePath": "mod-images/scarlet_spider.jpg",
+      "downloadLink": "https://cdn.getdata.one/melon/files/de1f0fa0-4ebb-455a-9e2e-d55120dc2665.melmod",
+      "pageLink": "https://melonplay.com/mod/scarlet-spider-id53993",
+      "source": "melonplay",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
+    {
+      "id": "ichigos_bankai",
+      "name": "Ichigo’s Bankai",
+      "author": "splksd",
+      "dateAdded": "2026-11-29T01:06:09.671Z",
+      "category": "Pack",
+      "imageStoragePath": "mod-images/ichigos_bankai.jpg",
+      "downloadLink": "https://cdn.getdata.one/melon/files/5cf51b30-13a6-4a62-b6bf-211aeaee0a77.zip",
+      "pageLink": "https://melonplay.com/mod/ichigo-s-bankai-id53994",
+      "source": "melonplay",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "gta_template",
       "name": "GTA Template",
