@@ -1,8 +1,21 @@
 {
   "version": 3,
-  "totalMods": 3490,
-  "lastUpdated": "2026-11-29T01:03:53.682Z",
+  "totalMods": 3491,
+  "lastUpdated": "2026-11-29T01:04:00.053Z",
   "mods": [
+    {
+      "id": "the_prototype_by_deleteriousmods",
+      "name": "The Prototype by DeleteriousMods",
+      "author": "@DeleteriousMods",
+      "dateAdded": "2026-11-29T01:03:55.816Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/the_prototype_by_deleteriousmods.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/ThePrototypeModDeleterious.zip",
+      "pageLink": "https://melmod.com/the-prototype-by-deleteriousmods/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "captain_clark_entity",
       "name": "Captain clark entity",
