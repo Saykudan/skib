@@ -1,8 +1,21 @@
 {
   "version": 3,
-  "totalMods": 3488,
-  "lastUpdated": "2026-11-29T01:03:41.438Z",
+  "totalMods": 3489,
+  "lastUpdated": "2026-11-29T01:03:47.772Z",
   "mods": [
+    {
+      "id": "verity_mod__normal_forms",
+      "name": "Verity mod + normal forms",
+      "author": "@Kais",
+      "dateAdded": "2026-11-29T01:03:40.949Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/verity_mod__normal_forms.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/Kaisveritymod2.zip",
+      "pageLink": "https://melmod.com/verientity-mod-normal-forms/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "jormugandr",
       "name": "Jormugandr",
