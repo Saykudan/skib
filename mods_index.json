@@ -1,8 +1,34 @@
 {
   "version": 3,
-  "totalMods": 3485,
-  "lastUpdated": "2026-11-29T01:03:27.903Z",
+  "totalMods": 3487,
+  "lastUpdated": "2026-11-29T01:03:34.799Z",
   "mods": [
+    {
+      "id": "verity_by_ravempg",
+      "name": "Verity by RaveMPG",
+      "author": "@RaveMPG",
+      "dateAdded": "2026-11-29T01:03:32.184Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/verity_by_ravempg.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/verityRaveMPG.zip",
+      "pageLink": "https://melmod.com/verity-by-ravempg/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
+    {
+      "id": "spider-man_brand_new_day",
+      "name": "Spider-Man: Brand New Day",
+      "author": "@iiKxaye",
+      "dateAdded": "2026-11-29T01:03:26.804Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/spider-man_brand_new_day.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/SpidermanBrandNewDay.zip",
+      "pageLink": "https://melmod.com/spider-man-brand-new-day/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "twixxels_stalker",
       "name": "twixxels stalker",
