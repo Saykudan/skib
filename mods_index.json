@@ -1,8 +1,21 @@
 {
   "version": 3,
-  "totalMods": 3507,
-  "lastUpdated": "2026-11-29T01:07:11.370Z",
+  "totalMods": 3508,
+  "lastUpdated": "2026-11-29T01:07:18.296Z",
   "mods": [
+    {
+      "id": "israeli_pack",
+      "name": "Israeli pack",
+      "author": "yolo",
+      "dateAdded": "2026-11-29T01:07:06.959Z",
+      "category": "Firearms",
+      "imageStoragePath": "mod-images/israeli_pack.jpg",
+      "downloadLink": "https://cdn.getdata.one/melon/files/Israeli-weapons-by-JDM_1791789491.zip",
+      "pageLink": "https://melonplay.com/mod/israeli-pack-id53128",
+      "source": "melonplay",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "us_army_of_the_2000s_-_army_of_freedom",
       "name": "US Army of the 2000s - \"Army of Freedom\"",
