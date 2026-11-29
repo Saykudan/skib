@@ -1,8 +1,34 @@
 {
   "version": 3,
-  "totalMods": 3501,
-  "lastUpdated": "2026-11-29T01:06:44.783Z",
+  "totalMods": 3503,
+  "lastUpdated": "2026-11-29T01:06:51.514Z",
   "mods": [
+    {
+      "id": "ichigo_kurosak",
+      "name": "Ichigo Kurosak",
+      "author": "iiKxaye",
+      "dateAdded": "2026-11-29T01:06:43.250Z",
+      "category": "Living",
+      "imageStoragePath": "mod-images/ichigo_kurosak.jpg",
+      "downloadLink": "https://cdn.getdata.one/melon/files/caf7d596-ad77-464a-a41e-f4905f765f01.zip",
+      "pageLink": "https://melonplay.com/mod/ichigo-kurosak-id53983",
+      "source": "melonplay",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
+    {
+      "id": "counter_strike_2",
+      "name": "counter strike 2",
+      "author": "yolo",
+      "dateAdded": "2026-11-29T01:06:43.249Z",
+      "category": "Living",
+      "imageStoragePath": "mod-images/counter_strike_2.jpg",
+      "downloadLink": "https://cdn.getdata.one/melon/files/dc92d902-2625-42b2-b949-fceec2997cb6.melmod",
+      "pageLink": "https://melonplay.com/mod/counter-strike-2-id53985",
+      "source": "melonplay",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "bleach_espada",
       "name": "Bleach Espada",
