@@ -1,8 +1,34 @@
 {
   "version": 3,
-  "totalMods": 3472,
-  "lastUpdated": "2026-11-29T01:02:35.171Z",
+  "totalMods": 3474,
+  "lastUpdated": "2026-11-29T01:02:42.788Z",
   "mods": [
+    {
+      "id": "gus_kus_and_dus_v2__ape_v2_with_gore_lethal_ape",
+      "name": "Gus, Kus, And Dus V2 + APE V2 WITH GORE Lethal Ape",
+      "author": "@CBGamerOFFC",
+      "dateAdded": "2026-11-29T01:02:39.588Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/gus_kus_and_dus_v2__ape_v2_with_gore_lethal_ape.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/CBSGUSKUSDUSV2MODAPEV2.zip",
+      "pageLink": "https://melmod.com/gus-kus-and-dus-v2-ape-v2-with-gore-lethal-ape/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
+    {
+      "id": "scary_baboon",
+      "name": "Scary Baboon",
+      "author": "@CBGamerOFFC",
+      "dateAdded": "2026-11-29T01:02:37.501Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/scary_baboon.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/CBSSCARYBABOONPACKMOD.zip",
+      "pageLink": "https://melmod.com/scary-baboon/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "lethal_ape_forest_and_secret_monster",
       "name": "Lethal ape forest and secret monster",
