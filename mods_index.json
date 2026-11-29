@@ -1,8 +1,21 @@
 {
   "version": 3,
-  "totalMods": 3487,
-  "lastUpdated": "2026-11-29T01:03:34.799Z",
+  "totalMods": 3488,
+  "lastUpdated": "2026-11-29T01:03:41.438Z",
   "mods": [
+    {
+      "id": "jormugandr",
+      "name": "Jormugandr",
+      "author": "@Kais",
+      "dateAdded": "2026-11-29T01:03:34.256Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/jormugandr.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/Kais_jormugandr.zip",
+      "pageLink": "https://melmod.com/jormugandr/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "verity_by_ravempg",
       "name": "Verity by RaveMPG",
