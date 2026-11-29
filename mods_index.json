@@ -1,8 +1,21 @@
 {
   "version": 3,
-  "totalMods": 3484,
-  "lastUpdated": "2026-11-29T01:03:21.085Z",
+  "totalMods": 3485,
+  "lastUpdated": "2026-11-29T01:03:27.903Z",
   "mods": [
+    {
+      "id": "twixxels_stalker",
+      "name": "twixxels stalker",
+      "author": "@Kais",
+      "dateAdded": "2026-11-29T01:03:24.731Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/twixxels_stalker.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/Twixxelsstalkermod.zip",
+      "pageLink": "https://melmod.com/twixxels-stalker/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "eren_attack_titan_by_kais",
       "name": "Eren attack titan by Kais",
