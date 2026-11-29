@@ -1,8 +1,21 @@
 {
   "version": 3,
-  "totalMods": 3506,
-  "lastUpdated": "2026-11-29T01:07:04.921Z",
+  "totalMods": 3507,
+  "lastUpdated": "2026-11-29T01:07:11.370Z",
   "mods": [
+    {
+      "id": "us_army_of_the_2000s_-_army_of_freedom",
+      "name": "US Army of the 2000s - \"Army of Freedom\"",
+      "author": "yolo",
+      "dateAdded": "2026-11-29T01:06:56.910Z",
+      "category": "Firearms",
+      "imageStoragePath": "mod-images/us_army_of_the_2000s_-_army_of_freedom.jpg",
+      "downloadLink": "https://cdn.getdata.one/melon/files/army-of-freedom-by-JDM_1791791086.zip",
+      "pageLink": "https://melonplay.com/mod/us-army-of-the-2000s-army-of-freedom-id53129",
+      "source": "melonplay",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "terranova_city",
       "name": "Terranova City",
