@@ -1,8 +1,21 @@
 {
   "version": 3,
-  "totalMods": 3505,
-  "lastUpdated": "2026-11-29T01:06:58.462Z",
+  "totalMods": 3506,
+  "lastUpdated": "2026-11-29T01:07:04.921Z",
   "mods": [
+    {
+      "id": "terranova_city",
+      "name": "Terranova City",
+      "author": "fikistr_lalka",
+      "dateAdded": "2026-11-29T01:06:56.909Z",
+      "category": "Maps",
+      "imageStoragePath": "mod-images/terranova_city.jpg",
+      "downloadLink": "https://cdn.getdata.one/melon/files/terranova-city_1791791447.melsave",
+      "pageLink": "https://melonplay.com/mod/terranova-city-id53130",
+      "source": "melonplay",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "going_merry",
       "name": "Going Merry",
