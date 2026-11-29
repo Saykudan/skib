@@ -1,8 +1,21 @@
 {
   "version": 3,
-  "totalMods": 3508,
-  "lastUpdated": "2026-11-29T01:07:18.296Z",
+  "totalMods": 3509,
+  "lastUpdated": "2026-11-29T01:08:43.045Z",
   "mods": [
+    {
+      "id": "people__modpack",
+      "name": "People  Modpack",
+      "author": "ImGuHH",
+      "dateAdded": "2026-11-29T01:08:35.045Z",
+      "category": "Pack",
+      "imageStoragePath": "mod-images/people__modpack.jpg",
+      "downloadLink": "https://cdn.getdata.one/melon/files/people-playground-modpack-by-imguhh_1686300028.zip",
+      "pageLink": "https://melonplay.com/mod/people-modpack-id44",
+      "source": "melonplay",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "israeli_pack",
       "name": "Israeli pack",
