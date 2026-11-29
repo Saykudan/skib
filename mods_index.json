@@ -1,8 +1,34 @@
 {
   "version": 3,
-  "totalMods": 3480,
-  "lastUpdated": "2026-11-29T01:03:08.418Z",
+  "totalMods": 3482,
+  "lastUpdated": "2026-11-29T01:03:14.688Z",
   "mods": [
+    {
+      "id": "mini_mini.exe",
+      "name": "mini mini.exe",
+      "author": "@Payasos de Fede",
+      "dateAdded": "2026-11-29T01:03:11.532Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/mini_mini.exe.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/miniexe.zip",
+      "pageLink": "https://melmod.com/mini-mini.exe/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
+    {
+      "id": "godzilla_minus_one",
+      "name": "godzilla minus one",
+      "author": "@Kai’s workshop",
+      "dateAdded": "2026-11-29T01:03:09.269Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/godzilla_minus_one.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/Kaisgojiraone.zip",
+      "pageLink": "https://melmod.com/godzilla-minus-one/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "godzilla_minus_zero",
       "name": "Godzilla minus zero",
