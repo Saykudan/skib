@@ -1,8 +1,34 @@
 {
   "version": 3,
-  "totalMods": 3482,
-  "lastUpdated": "2026-11-29T01:03:14.688Z",
+  "totalMods": 3484,
+  "lastUpdated": "2026-11-29T01:03:21.085Z",
   "mods": [
+    {
+      "id": "eren_attack_titan_by_kais",
+      "name": "Eren attack titan by Kais",
+      "author": "@Kais",
+      "dateAdded": "2026-11-29T01:03:18.395Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/eren_attack_titan_by_kais.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/Erenattacktitanmod.zip",
+      "pageLink": "https://melmod.com/eren-attack-titan-by-kais/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
+    {
+      "id": "spider-man_and_hulk_bnd",
+      "name": "Spider-Man and Hulk BND",
+      "author": "@iiKxaye",
+      "dateAdded": "2026-11-29T01:03:16.750Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/spider-man_and_hulk_bnd.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/SpiderManandHulkBND.zip",
+      "pageLink": "https://melmod.com/spider-man-and-hulk-bnd/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "mini_mini.exe",
       "name": "mini mini.exe",
