@@ -1,8 +1,21 @@
 {
   "version": 3,
-  "totalMods": 3491,
-  "lastUpdated": "2026-11-29T01:04:00.053Z",
+  "totalMods": 3492,
+  "lastUpdated": "2026-11-29T01:06:18.431Z",
   "mods": [
+    {
+      "id": "gta_template",
+      "name": "GTA Template",
+      "author": "nolemplayland",
+      "dateAdded": "2026-11-29T01:06:09.670Z",
+      "category": "Pack",
+      "imageStoragePath": "mod-images/gta_template.jpg",
+      "downloadLink": "https://cdn.getdata.one/melon/files/25fe26c1-bc50-44b2-9d53-443d7f2701cf.zip",
+      "pageLink": "https://melonplay.com/mod/gta-template-id55176",
+      "source": "melonplay",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "the_prototype_by_deleteriousmods",
       "name": "The Prototype by DeleteriousMods",
