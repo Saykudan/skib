@@ -1,8 +1,34 @@
 {
   "version": 3,
-  "totalMods": 3499,
-  "lastUpdated": "2026-11-29T01:06:38.346Z",
+  "totalMods": 3501,
+  "lastUpdated": "2026-11-29T01:06:44.783Z",
   "mods": [
+    {
+      "id": "bleach_espada",
+      "name": "Bleach Espada",
+      "author": "splksd",
+      "dateAdded": "2026-11-29T01:06:36.484Z",
+      "category": "Pack",
+      "imageStoragePath": "mod-images/bleach_espada.jpg",
+      "downloadLink": "https://cdn.getdata.one/melon/files/25092c95-2381-4b51-a8e8-195b695604f6.zip",
+      "pageLink": "https://melonplay.com/mod/bleach-espada-id53986",
+      "source": "melonplay",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
+    {
+      "id": "pacific_rim__gipsy_danger",
+      "name": "Pacific Rim – GIPSY DANGER",
+      "author": "fikistr_lalka",
+      "dateAdded": "2026-11-29T01:06:36.482Z",
+      "category": "Pack",
+      "imageStoragePath": "mod-images/pacific_rim__gipsy_danger.jpg",
+      "downloadLink": "https://cdn.getdata.one/melon/files/1f547af9-0e62-4d90-a7a3-5ef76850370a.zip",
+      "pageLink": "https://melonplay.com/mod/pacific-rim-gipsy-danger-id53987",
+      "source": "melonplay",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "homelander_-_patriot_-_stronghold",
       "name": "Homelander - Patriot - Stronghold",
