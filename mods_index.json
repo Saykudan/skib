@@ -1,8 +1,21 @@
 {
   "version": 3,
-  "totalMods": 3460,
-  "lastUpdated": "2026-09-25T00:39:58.568Z",
+  "totalMods": 3461,
+  "lastUpdated": "2026-11-29T01:01:51.802Z",
   "mods": [
+    {
+      "id": "godzilla_bloodbath",
+      "name": "Godzilla Bloodbath",
+      "author": "@Kai's Workshop",
+      "dateAdded": "2026-11-29T01:01:46.379Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/godzilla_bloodbath.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/Godzilla_Bloodbath.zip",
+      "pageLink": "https://melmod.com/godzilla-bloodbath/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "captain_clark",
       "name": "Captain clark",
