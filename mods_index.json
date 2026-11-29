@@ -1,8 +1,47 @@
 {
   "version": 3,
-  "totalMods": 3461,
-  "lastUpdated": "2026-11-29T01:01:51.802Z",
+  "totalMods": 3464,
+  "lastUpdated": "2026-11-29T01:02:05.561Z",
   "mods": [
+    {
+      "id": "mr_puzzle",
+      "name": "Mr puzzle",
+      "author": "@slasher_workshop",
+      "dateAdded": "2026-11-29T01:01:58.492Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/mr_puzzle.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/mrpuzzle.zip",
+      "pageLink": "https://melmod.com/mr-puzzle/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
+    {
+      "id": "lovity",
+      "name": "Lovity",
+      "author": "@mecha rex",
+      "dateAdded": "2026-11-29T01:01:55.010Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/lovity.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/Lovity.zip",
+      "pageLink": "https://melmod.com/lovity/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
+    {
+      "id": "cruelity",
+      "name": "Cruelity",
+      "author": "@mecha rex",
+      "dateAdded": "2026-11-29T01:01:48.352Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/cruelity.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/Cruelity.zip",
+      "pageLink": "https://melmod.com/cruelity/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "godzilla_bloodbath",
       "name": "Godzilla Bloodbath",
