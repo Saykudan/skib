@@ -1,8 +1,34 @@
 {
   "version": 3,
-  "totalMods": 3503,
-  "lastUpdated": "2026-11-29T01:06:51.514Z",
+  "totalMods": 3505,
+  "lastUpdated": "2026-11-29T01:06:58.462Z",
   "mods": [
+    {
+      "id": "going_merry",
+      "name": "Going Merry",
+      "author": "waflayrka",
+      "dateAdded": "2026-11-29T01:06:49.794Z",
+      "category": "Build",
+      "imageStoragePath": "mod-images/going_merry.jpg",
+      "downloadLink": "https://cdn.getdata.one/melon/files/good-merry_1791874080.melsave",
+      "pageLink": "https://melonplay.com/mod/going-merry-id53177",
+      "source": "melonplay",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
+    {
+      "id": "ultrakill_minos_prime",
+      "name": "ultrakill minos prime",
+      "author": "сигма могг могг",
+      "dateAdded": "2026-11-29T01:06:49.793Z",
+      "category": "Living",
+      "imageStoragePath": "mod-images/ultrakill_minos_prime.jpg",
+      "downloadLink": "https://cdn.getdata.one/melon/files/Minos-prime_1791875558.melmod",
+      "pageLink": "https://melonplay.com/mod/ultrakill-minos-prime-id53179",
+      "source": "melonplay",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "ichigo_kurosak",
       "name": "Ichigo Kurosak",
