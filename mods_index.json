@@ -1,8 +1,34 @@
 {
   "version": 3,
-  "totalMods": 3464,
-  "lastUpdated": "2026-11-29T01:02:05.561Z",
+  "totalMods": 3466,
+  "lastUpdated": "2026-11-29T01:02:11.895Z",
   "mods": [
+    {
+      "id": "honcho",
+      "name": "Honcho",
+      "author": "@SwordMelonMpg",
+      "dateAdded": "2026-11-29T01:02:07.642Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/honcho.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/Honchobodyparts.zip",
+      "pageLink": "https://melmod.com/honcho/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
+    {
+      "id": "jimmyprotoapebludgeraldbloodman",
+      "name": "Jimmy/protoape/blud/gerald/bloodman",
+      "author": "@@Budsta-k6f",
+      "dateAdded": "2026-11-29T01:02:05.942Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/jimmyprotoapebludgeraldbloodman.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/Jimmy_protoape_bloodman_blud_gerald1.zip",
+      "pageLink": "https://melmod.com/jimmyprotoapebludgeraldbloodman/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "mr_puzzle",
       "name": "Mr puzzle",
