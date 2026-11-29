@@ -1,7 +1,7 @@
 {
   "version": 3,
   "totalMods": 3510,
-  "lastUpdated": "2026-11-29T01:27:59.991Z",
+  "lastUpdated": "2026-11-29T01:36:34.447Z",
   "mods": [
     {
       "id": "terrarias_murasama_by_jaahee",
@@ -39,7 +39,8 @@
       "downloadLink": "https://cdn.getdata.one/melon/files/Israeli-weapons-by-JDM_1791789491.zip",
       "pageLink": "https://melonplay.com/mod/israeli-pack-id53128",
       "source": "melonplay",
-      "uploadStatus": "new",
+      "uploadStatus": "uploaded",
+      "uploadedAt": "2026-11-29T01:36:24.690Z",
       "prepareStatus": true,
       "imageUpdatedAt": 1795915565949
     },
@@ -53,7 +54,8 @@
       "downloadLink": "https://cdn.getdata.one/melon/files/army-of-freedom-by-JDM_1791791086.zip",
       "pageLink": "https://melonplay.com/mod/us-army-of-the-2000s-army-of-freedom-id53129",
       "source": "melonplay",
-      "uploadStatus": "new",
+      "uploadStatus": "uploaded",
+      "uploadedAt": "2026-11-29T01:36:26.463Z",
       "prepareStatus": true,
       "imageUpdatedAt": 1795915594141
     },
@@ -93,7 +95,8 @@
       "downloadLink": "https://cdn.getdata.one/melon/files/Minos-prime_1791875558.melmod",
       "pageLink": "https://melonplay.com/mod/ultrakill-minos-prime-id53179",
       "source": "melonplay",
-      "uploadStatus": "new",
+      "uploadStatus": "uploaded",
+      "uploadedAt": "2026-11-29T01:36:28.042Z",
       "prepareStatus": true,
       "imageUpdatedAt": 1795915635114
     },
@@ -133,7 +136,8 @@
       "downloadLink": "https://cdn.getdata.one/melon/files/25092c95-2381-4b51-a8e8-195b695604f6.zip",
       "pageLink": "https://melonplay.com/mod/bleach-espada-id53986",
       "source": "melonplay",
-      "uploadStatus": "new",
+      "uploadStatus": "uploaded",
+      "uploadedAt": "2026-11-29T01:36:29.597Z",
       "prepareStatus": true,
       "imageUpdatedAt": 1795915657577
     },
@@ -147,7 +151,8 @@
       "downloadLink": "https://cdn.getdata.one/melon/files/1f547af9-0e62-4d90-a7a3-5ef76850370a.zip",
       "pageLink": "https://melonplay.com/mod/pacific-rim-gipsy-danger-id53987",
       "source": "melonplay",
-      "uploadStatus": "new",
+      "uploadStatus": "uploaded",
+      "uploadedAt": "2026-11-29T01:36:31.291Z",
       "prepareStatus": true,
       "imageUpdatedAt": 1795915678365
     },
