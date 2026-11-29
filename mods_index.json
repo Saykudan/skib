@@ -1,8 +1,34 @@
 {
   "version": 3,
-  "totalMods": 3468,
-  "lastUpdated": "2026-11-29T01:02:21.418Z",
+  "totalMods": 3470,
+  "lastUpdated": "2026-11-29T01:02:28.064Z",
   "mods": [
+    {
+      "id": "bm_gus__goop__rock_ape_lethal_ape",
+      "name": "BM Gus + Goop + Rock Ape Lethal Ape",
+      "author": "@CBGamerOFFC",
+      "dateAdded": "2026-11-29T01:02:22.456Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/bm_gus__goop__rock_ape_lethal_ape.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/CBSBMGOOLOSTMOD.zip",
+      "pageLink": "https://melmod.com/bm-gus-goop-rock-ape-lethal-ape/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
+    {
+      "id": "bloodman_v2_and_billy_lethal_ape",
+      "name": "Bloodman V2 And Billy Lethal Ape",
+      "author": "@CBGamerOFFC",
+      "dateAdded": "2026-11-29T01:02:20.195Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/bloodman_v2_and_billy_lethal_ape.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/CBSBLOODBILLYMOD.zip",
+      "pageLink": "https://melmod.com/bloodman-v2-and-billy/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "lurklenghtybloodman_lethal_ape",
       "name": "Lurk+lenghty+bloodman Lethal Ape​",
