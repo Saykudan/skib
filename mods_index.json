@@ -1,8 +1,21 @@
 {
   "version": 3,
-  "totalMods": 3489,
-  "lastUpdated": "2026-11-29T01:03:47.772Z",
+  "totalMods": 3490,
+  "lastUpdated": "2026-11-29T01:03:53.682Z",
   "mods": [
+    {
+      "id": "captain_clark_entity",
+      "name": "Captain clark entity",
+      "author": "@Kais",
+      "dateAdded": "2026-11-29T01:03:47.593Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/captain_clark_entity.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/Kaiscaptainclarkmod.zip",
+      "pageLink": "https://melmod.com/captain-clark-entity/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "verity_mod__normal_forms",
       "name": "Verity mod + normal forms",
