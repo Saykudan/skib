@@ -1,8 +1,21 @@
 {
   "version": 3,
-  "totalMods": 3476,
-  "lastUpdated": "2026-11-29T01:02:48.821Z",
+  "totalMods": 3477,
+  "lastUpdated": "2026-11-29T01:02:55.374Z",
   "mods": [
+    {
+      "id": "the_mines__redux_lethal_ape",
+      "name": "The Mines + Redux Lethal Ape",
+      "author": "@CBGamerOFFC",
+      "dateAdded": "2026-11-29T01:02:52.433Z",
+      "category": "Uncategorized",
+      "imageStoragePath": "mod-images/the_mines__redux_lethal_ape.jpg",
+      "downloadLink": "https://d4.melmod.com/mods/CBSMINESREDUXPACK.zip",
+      "pageLink": "https://melmod.com/the-mines-redux-lethal-ape/",
+      "source": "melmod",
+      "uploadStatus": "new",
+      "prepareStatus": false
+    },
     {
       "id": "hazardman_claw_tallerslender_and_grim_lethal_ape",
       "name": "Hazardman, Claw, Taller/Slender, and Grim Lethal Ape",
